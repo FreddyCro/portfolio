@@ -5,20 +5,20 @@
 | Date | Title | Link |
 |------|-------|------|
 | `12-26` | 脫單、戀愛好累好難？拆解新時代戀愛課題 | [聯合報](https://vip.udn.com/newmedia/2025/intimate-relationships/) |
-| `06-14` | 新太空時代：地緣角力、國安戰場、商業版圖 誰將搶占宇宙藍海? | [聯合報](https://vip.udn.com/newmedia/2025/newspaceera/) |
-| `02-04` | 自辦重劃發財夢：拆解一場圍繞土地的金錢遊戲 | [聯合報](https://vip.udn.com/newmedia/2025/landswindlers/) |
+| `06-14` | 新太空時代：地緣角力、國安戰場、商業版圖 誰將搶占宇宙藍海? | [聯合報](https://vip.udn.com/newmedia/2025/newspaceera/) (第39屆吳舜文新聞獎 深度報導獎－融媒體優勝) |
+| `02-04` | 自辦重劃發財夢：拆解一場圍繞土地的金錢遊戲 | [聯合報](https://vip.udn.com/newmedia/2025/landswindlers/) (第39屆吳舜文新聞獎 入圍深度報導獎－影音類 / 第九屆全球華文永續報導獎 融媒體首獎) |
 
 ### `2023`
 
 | Date | Title | Link |
 |------|-------|------|
-| `12-25` | 25個台北租屋故事 居住尊嚴被黑市剝奪 | [聯合報](https://vip.udn.com/newmedia/2023/rent-in-taipei/) |
+| `12-25` | 25個台北租屋故事 居住尊嚴被黑市剝奪 | [聯合報](https://vip.udn.com/newmedia/2023/rent-in-taipei/) (全球華文永續報導獎 深度報導獎－融媒體優勝 / 第八屆全球華文永續報導獎 融媒體入圍) |
 
 ### `2022`
 
 | Date | Title | Link |
 |------|-------|------|
-| `09-28` | 解凍格陵蘭 探訪世界的邊境 | [聯合報](https://vip.udn.com/newmedia/2022/greenland/) |
+| `09-28` | 解凍格陵蘭 探訪世界的邊境 | [聯合報](https://vip.udn.com/newmedia/2022/greenland/) (第七屆全球華文永續報導獎 融媒體入圍) |
 
 ### `2020`
 
