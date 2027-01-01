@@ -37,11 +37,6 @@
 | `07-09` |她的家庭 是台灣升學主義縮影 | [新媒體中心](https://udn.com/newmedia/2020/12-years-education/story/)|
 | `05-01` |How Taiwan Is Keeping COVID-19 at Bay | [聯合報](https://udn.com/newmedia/taiwan-keeps-covid-19-at-bay/) (衛福部委託)|
 | `04-22` |樹的無聲吶喊 | [願景工程](https://udn.com/newmedia/2020/scream-of-trees/) |
-
-### `2020`
-
-| Date | Title | Link |
-|------|-------|------|
 | `03-03` | 新冠肺炎 全球疫情即時追蹤 | [聯合報](https://udn.com/newmedia/2020/covid-19/) (2020年全球華文永續報導獎融媒體特別獎 / 卓越新聞獎 即時新聞 入圍) |
 | `03-03` | 抗新冠肺炎 台灣防疫決策贏在哪裡？ | [聯合報](https://udn.com/newmedia/2020/covid-19-timeline/) |
 | `02-24` | 圖解新冠肺炎台灣病例關係 | [Demo](https://freddycro.github.io/covid-19-taiwan/) / [聯合報](https://udn.com/newmedia/2020/covid-19-taiwan/)  (1000萬點閱數) |
