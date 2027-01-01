@@ -4,6 +4,7 @@
 
 | Date | Title | Link |
 |------|-------|------|
+| `12-28` | 消防員之死 火場救災致命環節 | [聯合報](https://vip.udn.com/newmedia/2026/firefighter_the_cost_of_duty/) |
 | `10-12` | 宜居城市互動地圖 測測看你適合住在哪個地區？ | [聯合報](https://vip.udn.com/newmedia/2026/livable_city_map/) |
 | `09-01` | 聯合七五‧智慧未來 | [聯合報](https://vip.udn.com/newmedia/2026/udn75/) |
 
